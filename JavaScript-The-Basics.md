@@ -20,9 +20,9 @@ It is possible to add strings together. This is called concatenation. Strings ca
 2. "Hello World".length --> Gives length of string (11)
 3. "Hello"[4] --> Access Individual Characters (o)
 
-
-
 # Variables
 A variable is a container/jar that stores a value that we can recall later. Variables follow the camelCase naming convention e.g. They follow the below format:
 var varName = "VarName";
 var number = 5; 
+
+# Useful Built in Methods
